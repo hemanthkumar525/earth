@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>3D Earth Weather</title>
+  <style>
+    body { margin: 0; overflow: hidden; background: #000; }
+    #weather-info {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      color: white;
+      background: rgba(0, 0, 0, 0.5);
+      padding: 10px;
+      border-radius: 5px;
+      max-width: 230px;
+      font-family: Arial;
+      font-size: 14px;
+    }
+  </style>
+  <!-- Add this importmap to your head -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.162.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.162.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="weather-info">Click on Earth to get weather...</div>
+  <canvas id="earthCanvas"></canvas>
+
+  <script type="module" src="./main.js"></script>
+
+</body>
+</html> 
